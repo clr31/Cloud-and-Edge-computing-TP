@@ -1,4 +1,6 @@
-Etape 1
+# TP2
+
+## Etape 1
 
 1. Le réseau privé permet aux machines virtuelles de pouvoir communiquer entre elles. La passerelle publique permet de se connecter aux machines virtuelles depuis l'extérieur en offrant un point d'entrée.
 
@@ -6,7 +8,7 @@ Etape 1
 
 3. Le paquet qui part de l'extérieur passe par le VPN external puis par la passerelle du routerdefault pour rejoindre les machines virtuelles du net-discovery.
 
-Etape 2
+## Etape 2
 
 1. Autoriser les flux en direction du port 22. Créer une paire de clés SSH. Récupérer la clé privée pour pouvoir se connecter à la vm via ssh. Assigner une adresse IP publique (choisir parmi les adresses ip flotantes) à notre VM. Ensuite se connecter en ssh avec la clé privée et l'ip publique associée à notre vm. 
 
@@ -14,13 +16,13 @@ Etape 2
 
 3. L'objectif des IP flottantes est de combler le manque d'adresses publiques disponibles en pouvant changer la VM associée à l'adresse IP flottante publique. A la différence, une adresse privée est fixée à chaque vm pour maintenir le lien entre les vm.
 
-Etape 3
+## Etape 3
 
 1. Les security Groups s'appliquent sur l'interface de la VM donc même avec une adresse publique, la dernière règle étant un 'deny_all', il est nécessaire d'ajouter des règles sur le security groups pour ouvrir les ports nécessaires au service. 
 
 2. La requête est envoyée de ma machine vers internet. Elle arrive ensuite sur le routeur via le réseau VPN external qui l'envoie à notre VM via le réseau privé net-discovery. Puis le même chemin est réalisé à l'inverse pour la réponse. 
 
-Etape 4 
+## Etape 4 
 
 1. Un snapshot est une version évoluée d'une image officielle dans laquelle on a par exemple installé des librairies, créé des fichiers… à finir
 
