@@ -1,6 +1,6 @@
-Andrieu Claire / Bos Justin - TP1
+# TP1 
 
-Etape 1
+## Etape 1
 
 1. Une machine virtuelle est une machine virtualisée par un hyperviseur pour donner partager les ressources de la machine hôte. La machine virtuelle contient son propre OS, son propre UserSpace ainsi que les ressources virtuelles qui lui ont été assignées.
 
